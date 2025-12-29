@@ -1,0 +1,35 @@
+.bg-color {
+  background-color: #eef4f7;
+  height: 100vh;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+}
+
+.h1 {
+  text-decoration: underline #52bbf0;
+  padding: 20px;
+}
+
+.li {
+  width: 45vw;
+  padding: 10px;
+  margin: 10px;
+  list-style-type: none;
+  background-color: white;
+}
+
+ul {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.img {
+  width: 43vw;
+}
+
+.loader {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
